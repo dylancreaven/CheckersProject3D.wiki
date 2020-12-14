@@ -41,7 +41,7 @@ I followed N3K EN's tutorials on making a Checkers game for creating the game's 
 Next part of development was to get the pieces moving across the board after the player drags them. Then I had to put in game logic to see if the spot was a valid move i.e. 
 * Was it a dark space
 * Was it one space diagonally from the piece's current position
-* Was the space empty
+* Was the space empty<br/>
 So the script is able to see the possible moves for each piece and can verify if a move is valid e.g. checks if there's a free space there, if the player is trying to jump over a piece, script has to make sure the piece is not the player's own colour i.e. a white piece can not jump over a white piece.
 ![In the middle of a Game](https://github.com/dylancreaven/CheckersProject3D/blob/main/Images/gameInSession.png)<br/>
 ### 21st November
