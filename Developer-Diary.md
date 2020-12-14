@@ -31,7 +31,7 @@ I met up with my designer, to show her what I had already created. At this point
 ![FeedBack From Designer](https://github.com/dylancreaven/CheckersProject3D/blob/main/Images/feedbackfromdesigner.png)
 
 ### 12th December 2020
-I messaged the designer a few questions and concerns of mine, especially with me not be able to implement an AI opponent in time for the deadline, and if it was okay to not prioritize the AI enemy and simply polish up the other aspects of the game e.g. Stats page, Main Menu, animations etc.
+I messaged the designer a few questions and concerns of mine, especially with me not be able to implement an AI opponent in time for the deadline, and if it was okay to not prioritize the AI enemy and simply polish up the other aspects of the game e.g. Stats page, Main Menu, animations etc. Which she said was okay by her, that the AI was not a top priority for this project and to focus on the other aspects, like listed above.
 ![Questions about Brief](https://github.com/dylancreaven/CheckersProject3D/blob/main/Images/qustionsaboutSpecs.png)
 ## Development 
 ### 1st November
