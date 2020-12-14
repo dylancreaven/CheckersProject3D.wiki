@@ -24,14 +24,15 @@ This Developer Diary reports the development a 3D Checkers board-game made in Un
 ## Meetings With Designer
 ***
 ### 21st October 2020
-I messaged the designer on Microsoft Team and asked her for the Design Document. Upon looking at the document, I realised that as this game was a Board game, it would be a bit more difficult than the other game categories because I would have to be able to implement turns for the two players, be able to recognize valid moves, tell the players when they **have** to make a certain move, i.e. when a player has the chance to jump over an opponent's piece they must take it. 
-
+I messaged the designer on Microsoft Team and asked her for the Design Document. Upon looking at the document, I realised that as this game was a Board game, it would be a bit more difficult than the other game categories because I would have to be able to implement turns for the two players, be able to recognize valid moves, tell the players when they **have** to make a certain move, i.e. when a player has the chance to jump over an opponent's piece they must take it.  
+![Asking For Brief](https://github.com/dylancreaven/CheckersProject3D/blob/main/askingForBrief.png)
 ### 29th November 2020
 I met up with my designer, to show her what I had already created. At this point, I had a very basic main menu with just a play button on it and a game level that was completely bare but for the checkers board. But at this point, I had a working checkers game between two players on one machine/device, and the designer seemed very happy with what I had put together. She asked me to add in a few items around the checkers board to not make it seem so bare and empty.
+![FeedBack From Designer](https://github.com/dylancreaven/CheckersProject3D/blob/main/feedbackfromdesigner.png)
 
 ### 12th December 2020
 I messaged the designer a few questions and concerns of mine, especially with me not be able to implement an AI opponent in time for the deadline, and if it was okay to not prioritize the AI enemy and simply polish up the other aspects of the game e.g. Stats page, Main Menu, animations etc.
-
+![Questions about Brief](https://github.com/dylancreaven/CheckersProject3D/blob/main/qustionsaboutSpecs.png)
 ## Development 
 ### 1st November
 To start development, I made a 3D game project in Unity. I started by importing in assets from [N3K EN](https://www.dropbox.com/s/s8h0kd0dhjqkv1q/checkers_art.rar?dl=0) on YouTube. This imported the Checker's board, pieces, and materials for each, including a material for when a piece is 'kinged'.
